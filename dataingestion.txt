@@ -5,10 +5,7 @@ ingesting more data singh branch!!
 "i JUST ADDED A NEW FILE IN THIS FEATURE"
 adding more data!!
 i am ingesting more data in rebase
-<<<<<<< HEAD
 adding diff
-=======
 commit 1
 commit 2
 commit 3
->>>>>>> f50d0e0 (commit123)
